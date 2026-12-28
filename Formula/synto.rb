@@ -6,6 +6,12 @@ class Synto < Formula
   license "MIT"
   head "https://github.com/trungda/synto.git", branch: "main"
 
+  bottle do
+    root_url "https://github.com/trungda/homebrew-tap/releases/download/synto-0.1.0"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "bdea1aa7f42f1298a617f80705ff449965d73ccc6270b7469a6c30f98bf78bc4"
+    sha256 cellar: :any,                 x86_64_linux: "9835f4042d1c0168f6d750b31e85d9cfad62132562ed5e54df82f836d3c9d4ea"
+  end
+
   depends_on "rust" => :build
   depends_on "tmux"
 
